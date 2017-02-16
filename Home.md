@@ -3,7 +3,7 @@ This wiki contains the getting started content posted to both [Bluemix](https://
 
 ## Bluemix tile title and description
 **Respond to database changes**
-_Create actions that execute logic when text or images are inserted in a Cloudant database._
+_Create auto-scaling actions that execute logic when text or images are inserted in a Cloudant database._
 
 ## Accelerate intro
 A new programming model is emerging for cloud-native applications that lets developers write code that responds to events, such as records inserted or updated in a database. Platforms like OpenWhisk provide a runtime environment to manage the containers to run that code, and automate the complete create, start, stop, destroy lifecycle of the compute resources needed. This results in a better match between the cost of cloud resources consumed and business value earned.
