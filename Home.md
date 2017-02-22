@@ -36,9 +36,11 @@ A second action is created to respond to changes inserted into Cloudant by the f
 * [Build a cloud native app with Apache OpenWhisk](https://developer.ibm.com/tv/build-a-cloud-native-app-with-apache-openwhisk/) - At this live coding event, Daniel Krook provides an overview of serverless architectures, introduces the OpenWhisk programming model, and then deploys an OpenWhisk application on IBM Bluemix, while you watch, step-by-step.
 
 ## Accelerate blog post
-Data Processing with Cloudant – Responding to database changes in an event-driven architecture
+Responding to Cloudant database changes with OpenWhisk
 
-Computing has fundamentally changed as the Internet shifts away from human driven, request/response web applications. New cloud-native microservices are more and more likely to respond to machine or system initiated events than they are to human driven HTTP requests. This trends will continue as "things" outnumber humans on the Internet.
+In many of today's cloud-native applications, data is generated at a huge volume. It's often collected as a raw feed of information that must be replicated and transformed elsewhere. Many NoSQL platforms provide built in map/reduce functionality, but what if you have to invoke another database or system instead?
 
-New computing models are emerging to address this trend, one of the most interesting is called "serverless." 
+With an event-driven architecture built on OpenWhisk, you can write functions that respond to changes in databases and execute logic to process or send data to other systems in a distributed architecture. And you would have paid only for the resources consumed by your analytics functions for the fractions of a second that they ran.
+
+This is the promise of an event-driven, serverless architecture for new cloud-native applications such as those that support database transformations in analytics applications. Check out the new OpenWhisk 101 project on responding to Cloudant data changes and start seeing the value in your data, not worrying about whether you'll have enough servers to extract insights from it.
 
