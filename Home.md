@@ -1,4 +1,4 @@
-# OpenWhisk 101: Cloudant Data Processing
+# OpenWhisk Hands On: Cloudant Data Processing
 This wiki contains the getting started content posted to both [Bluemix](https://console.ng.bluemix.net/openwhisk/) and the [Accelerate developer advocacy](https://developer.ibm.com/accelerate/) site.
 
 ## Bluemix tile title and description
