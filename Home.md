@@ -36,7 +36,7 @@ A second action is created to respond to changes inserted into Cloudant by the f
 * [Build a cloud native app with Apache OpenWhisk](https://developer.ibm.com/tv/build-a-cloud-native-app-with-apache-openwhisk/) - At this live coding event, Daniel Krook provides an overview of serverless architectures, introduces the OpenWhisk programming model, and then deploys an OpenWhisk application on IBM Bluemix, while you watch, step-by-step.
 
 ## Accelerate blog post
-Respond to Cloudant database changes with OpenWhisk
+Analyze Cloudant database changes with OpenWhisk
 
 In many of today's cloud-native applications, data is generated at huge volumes. It's often collected as a raw feed of information that must be replicated, processed, and transformed to extract value. Many NoSQL platforms provide built in map/reduce functionality, but what if you have to invoke another data service or system instead?
 
