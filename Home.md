@@ -36,11 +36,11 @@ A second action is created to respond to changes inserted into Cloudant by the f
 * [Build a cloud native app with Apache OpenWhisk](https://developer.ibm.com/tv/build-a-cloud-native-app-with-apache-openwhisk/) - At this live coding event, Daniel Krook provides an overview of serverless architectures, introduces the OpenWhisk programming model, and then deploys an OpenWhisk application on IBM Bluemix, while you watch, step-by-step.
 
 ## Accelerate blog post
-Responding to Cloudant database changes with OpenWhisk
+Respond to Cloudant database changes with OpenWhisk
 
-In many of today's cloud-native applications, data is generated at a huge volume. It's often collected as a raw feed of information that must be replicated and transformed elsewhere. Many NoSQL platforms provide built in map/reduce functionality, but what if you have to invoke another database or system instead?
+In many of today's cloud-native applications, data is generated at huge volumes. It's often collected as a raw feed of information that must be replicated, processed, and transformed to extract value. Many NoSQL platforms provide built in map/reduce functionality, but what if you have to invoke another data service or system instead?
 
-With an event-driven architecture built on OpenWhisk, you can write functions that respond to changes in databases and execute logic to process or send data to other systems in a distributed architecture. And you would have paid only for the resources consumed by your analytics functions for the fractions of a second that they ran.
+With an event-driven architecture built on OpenWhisk, you can write functions that respond to changes in databases and execute logic to process or send data to other systems in a modern distributed architecture. And you would only pay for the resources consumed by your analysis logic for the fractions of a second that it runs.
 
-This is the promise of an event-driven, serverless architecture for new cloud-native applications such as those that support database transformations in analytics applications. Check out the new OpenWhisk 101 project on responding to Cloudant data changes and start seeing the value in your data, not worrying about whether you'll have enough servers to extract insights from it.
+This is the promise of an event-driven, serverless architecture for new cloud-native analytics applications such as those that support database transformations. Check out the new OpenWhisk demo  on responding to Cloudant data changes and start realizing the value in your data, not worrying about whether you'll have enough servers to extract insights from it.
 
