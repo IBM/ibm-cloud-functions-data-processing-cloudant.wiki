@@ -6,7 +6,9 @@ This wiki contains the getting started content posted to both [Bluemix](https://
 _Create auto-scaling actions that execute logic when text or images are inserted into a Cloudant database._
 
 ## Accelerate intro
-Serverless platforms like Apache OpenWhisk provide a runtime that scales automatically in response to demand, resulting in a better match between the cost of cloud resources consumed and business value gained. One of the key use cases for OpenWhisk is to execute logic in response to records inserted or updated in a database. Instead of pre-provisioning resources in anticipation of demand, OpenWhisk actions are started and destroyed only as needed in response to demand. Each event handler action scales (and is billed) independently in direct correlation to the volume of requests
+Serverless platforms like Apache OpenWhisk provide a runtime that scales automatically in response to demand, resulting in a better match between the cost of cloud resources consumed and business value gained. One of the key use cases for OpenWhisk is to execute logic in response to records inserted or updated in a database. 
+
+Instead of pre-provisioning resources in anticipation of demand, OpenWhisk actions are started and destroyed only as needed in response to demand. Each event handler action scales (and is billed) independently in direct correlation to the volume of requests.
 
 ## Accelerate overview
 This project shows the power of serverless, event-driven architectures to execute code in response to database changes. 
